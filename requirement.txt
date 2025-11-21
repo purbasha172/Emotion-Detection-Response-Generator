@@ -1,0 +1,13 @@
+transformers>=4.30.0
+datasets
+torch>=1.12
+sentencepiece
+scikit-learn
+nltk
+sacremoses
+rouge-score
+tensorboard
+accelerate
+numpy
+pandas
+scipy

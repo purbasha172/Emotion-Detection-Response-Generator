@@ -1,0 +1,9 @@
+model:
+emotion_model: roberta-base
+response_model: gpt2
+training:
+max_seq_length: 128
+resp_max_length: 64
+batch_size: 8
+epochs_emotion: 3
+epochs_resp: 3
